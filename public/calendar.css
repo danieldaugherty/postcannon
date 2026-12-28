@@ -1,0 +1,37 @@
+#calendar { container-type: inline-size; }
+.calendar-controls, .calendar-period { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+.calendar-dates button { padding-inline: .62rem; }
+#calendar .calendar-controls input, #calendar .calendar-controls select { width: auto; font-size: .875rem; padding-block: .49rem; }
+.calendar-switch { display: flex; }
+.calendar-switch button:first-child { border-radius: 9px 0 0 9px; }
+.calendar-switch button + button { border-radius: 0 9px 9px 0; margin-left: -1px; }
+.calendar-switch [aria-pressed=true] { background: var(--text); color: white; border-color: var(--text); z-index: 1; }
+.calendar-period { margin: 1.4rem 0 1rem; }
+.calendar-days { display: grid; gap: 8px; align-items: stretch; }
+.calendar-days[data-view=week] { grid-template-columns: repeat(7,minmax(0,1fr)); }
+.calendar-day { background: #edf0f4; padding: 6px; border-radius: 12px; min-width: 0; }
+.calendar-day-label { width: 100%; border-color: transparent; background: none; padding: 8px 2px; }
+.calendar-day-label[aria-current] { color: var(--accent); background: var(--tint); }
+.calendar-card { background: white; display: grid; justify-items: start; align-content: start; gap: .4rem; padding: 10px; border: 1px solid var(--border); border-radius: 10px; font-size: .84rem; margin-block: 7px; overflow-wrap: anywhere; }
+.calendar-card > * { min-width: 0; max-width: 100%; }
+.calendar-card .actions { gap: 4px; }
+.calendar-card button { padding: 4px 7px; font-size: .78rem; }
+.calendar-card time { color: var(--muted); font-size: .76rem; }
+.calendar-card p { font-weight: 600; }
+.calendar-card .overlap { color: #94451a; }
+.calendar-day > p { text-align: center; font-size: .84rem; padding-block: 34px; }
+[data-view=day] .calendar-day { padding: 0; background: none; }
+[data-view=day] .calendar-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 15px; }
+[data-view=day] .calendar-card p { flex: 1 1 180px; }
+#calendar dialog p { overflow-wrap: anywhere; }
+@container (max-width: 920px) {
+  .calendar-days[data-view=week] { grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+  .calendar-day > p { padding: 8px 0; }
+}
+@container (max-width: 420px) {
+  .calendar-controls .actions { gap: 6px; }
+  .calendar-dates button { padding-inline: .42rem; }
+  .calendar-days[data-view=week] { grid-template-columns: minmax(0,1fr); }
+  .calendar-day-label { justify-content: start; padding-left: .5rem; }
+  .calendar-day > p { text-align: left; padding: 0 .5rem .4rem; }
+}

@@ -1,0 +1,24 @@
+#imports { display: grid; gap: 18px; }
+#views > #imports > .panel + .panel { margin-top: 0; }
+.import-watch header, .import-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.import-watch header p { margin-top: 5px; font-size: .9rem; }
+.import-watch form { margin-top: 18px; }
+.import-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.import-check, .path-picker { display: flex; align-items: center; gap: 10px; }
+.path-picker button, .import-row button { flex-shrink: 0; }
+.import-check input { margin: 0; width: 17px; height: 17px; }
+.import-recent:not(:empty) { margin-top: 18px; }
+.import-row { padding: 13px 0; border-top: 1px solid var(--border); margin-top: 8px; overflow-wrap: anywhere; }
+.import-row > div { display: grid; min-width: 0; gap: 3px; }
+@media (max-width: 650px) {
+  .import-pair { grid-template-columns: minmax(0,1fr); }
+  .path-picker { flex-direction: column; align-items: stretch; }
+}
+.import-watch .import-row > div { flex: 1 1 19rem; gap: .35rem; }
+.import-watch .import-row > button { align-self: flex-start; }
+.import-watch .import-issue { color: #91381e; }
+.import-watch .import-checks { font-size: .86rem; min-width: 0; }
+.import-watch .import-checks summary { font-weight: 610; cursor: pointer; }
+.import-watch .import-checks ul { padding-left: 1.2rem; margin: .5rem 0; }
+.import-watch .import-checks li + li { margin-top: .3rem; }
+.import-watch #import-sidecar { margin-top: -.55rem; max-width: 76ch; }

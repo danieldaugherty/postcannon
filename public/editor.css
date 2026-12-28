@@ -1,0 +1,24 @@
+.schedule-editor {
+  width: min(94vw, 570px);
+  max-height: 90dvh;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+.schedule-editor fieldset, .editor-reddit { display: grid; gap: .8rem; }
+.schedule-editor fieldset { padding: 0; margin: 0; border: 0; }
+.schedule-editor [hidden], .editor-media:empty { display: none; }
+.schedule-editor .editor-title { margin-top: .4rem; font-size: .88rem; }
+.editor-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.editor-media { display: flex; align-items: center; gap: .8rem; }
+.editor-media img, .editor-media video {
+  max-width: 50%;
+  max-height: 9rem;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.schedule-editor fieldset .actions { justify-content: start; }
+.schedule-editor .error { white-space: pre-wrap; }
+.schedule-editor input, .schedule-editor label, .schedule-editor select { min-width: 0; }
+@media (max-width: 560px) {
+  .editor-pair { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,30 @@
+#transcript-tools {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: .75rem;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+#transcript-tools summary { cursor: pointer; font-size: .9rem; font-weight: 650; }
+#transcript-tools .transcript-hint { margin-top: .55rem; font-size: .83rem; }
+#transcript-tools .transcript-tools {
+  display: grid;
+  gap: .75rem;
+  margin-top: .8rem;
+  min-width: 0;
+}
+#transcript-tools [hidden], #transcript-tools :is(p,.transcript-results):empty { display: none; }
+#transcript-tools textarea { width: 100%; max-height: 24rem; }
+#transcript-tools select { min-width: 0; }
+#transcript-tools [role=status], #transcript-tools article { font-size: .85rem; }
+#transcript-tools button { font-size: .83rem; padding: .46rem .65rem; }
+#transcript-tools .transcript-generate { justify-self: start; color: var(--accent); }
+#transcript-tools article {
+  display: grid;
+  gap: .65rem;
+  background: var(--bg);
+  padding: .8rem;
+  border-radius: 8px;
+}
+#transcript-tools article + article { margin-top: .75rem; }
+#transcript-tools article p { max-height: 14rem; overflow: auto; white-space: pre-wrap; }

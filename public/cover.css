@@ -1,0 +1,50 @@
+#cover-picker {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: .7rem;
+  padding: .75rem;
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+}
+#cover-picker summary { cursor: pointer; font-weight: 680; }
+#cover-picker .cover-editor { display: grid; gap: .55rem; margin-top: .65rem; }
+#cover-picker video {
+  display: block;
+  width: 100%;
+  height: clamp(9rem, 29vh, 16rem);
+  object-fit: contain;
+  border-radius: .5rem;
+  background: #13161a;
+}
+#cover-picker input[type=range] {
+  width: 100%;
+  accent-color: var(--accent);
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  min-height: 2rem;
+}
+#cover-picker :is(.cover-row, .cover-controls) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .4rem;
+  font-variant-numeric: tabular-nums;
+}
+#cover-picker .cover-row {
+  margin-top: .65rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--border);
+}
+#cover-picker :is(.cover-row, .cover-controls) button { padding: .38rem .55rem; font-size: .81rem; }
+#cover-picker .cover-status:not(:empty) { margin-top: .6rem; }
+#cover-picker[hidden], #cover-picker [hidden], .composer-post .cover-preview + figure { display: none; }
+.composer-post .cover-preview img {
+  display: block;
+  width: 100%;
+  max-height: 9rem;
+  object-fit: contain;
+  border-radius: 5px;
+}

@@ -1,0 +1,22 @@
+.batch-head, .batch-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.batch-head select { max-width: min(24rem,100%); width: auto; }
+.batches [type=file]::file-selector-button { border: none; font: inherit; border-radius: 6px; padding: .42rem .72rem; background: var(--tint); color: var(--accent); cursor: pointer; margin-right: 12px; }
+.batch-new, .batch-report { margin-top: 16px; }
+.batch-report { display: grid; gap: 12px; }
+.batch-report p, .batch-row summary { font-size: .9rem; }
+.batch-row { padding: 16px 0; border-top: 1px solid var(--border); }
+.batch-row strong { font-size: .96rem; }
+.batch-row small { display: block; margin-top: 4px; }
+.batch-row input { width: 17px; height: 17px; margin: 0; }
+.batch-row > div:first-of-type { flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+.batch-row summary { margin-top: 4px; color: var(--muted); cursor: pointer; }
+.batch-row video { width: 100%; max-width: 400px; max-height: 260px; border-radius: 8px; background: var(--text); margin-top: 8px; }
+.batch-row details p { white-space: pre-wrap; }
+.batch-row p { margin-top: 8px; }
+.batch-progress:not(:empty), .batches > .error:not(:empty) { margin-top: 12px; }
+.batch-progress:not(:empty) { background: var(--tint); padding: 6px 12px; border-radius: 6px; }
+.batch-review { width: min(95vw,560px); }
+.batch-review h2, .batch-review small { display: block; margin-bottom: 12px; }
+.batch-review ul { padding-left: 1.3rem; max-height: 45vh; overflow: auto; overflow-wrap: anywhere; font-size: .88rem; }
+.batch-review li + li { margin-top: 8px; }
+.batch-review .actions { justify-content: flex-end; }

@@ -1,0 +1,73 @@
+/* Subset of Tabler Icons 3.62.0
+MIT License
+
+Copyright (c) 2020-2026 Paweł Kuna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+@font-face{font-family:"tabler-icons";src:url("/tabler-subset.woff") format("woff");font-display:block}
+.ti{font-family:"tabler-icons" !important;speak:none;font-style:normal;font-weight:normal;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.ti-brand-x:before{content:"\fc0f"}
+.ti-brand-bluesky:before{content:"\fd75"}
+.ti-brand-tiktok:before{content:"\ec73"}
+.ti-brand-reddit:before{content:"\ec8e"}
+.ti-brand-instagram:before{content:"\ec20"}
+.ti-bulb:before{content:"\ea51"}
+.ti-messages:before{content:"\eb6c"}
+.ti-pencil-plus:before{content:"\f1ec"}
+.ti-files:before{content:"\edef"}
+.ti-photo-video:before{content:"\fc95"}
+.ti-folder-plus:before{content:"\eaab"}
+.ti-stack-2:before{content:"\eef7"}
+.ti-calendar-week:before{content:"\fd30"}
+.ti-history:before{content:"\ebea"}
+.ti-users:before{content:"\ebf2"}
+.ti-bell:before{content:"\ea35"}
+.ti-chevron-left:before{content:"\ea60"}
+.ti-chevron-right:before{content:"\ea61"}
+.ti-folder-open:before{content:"\faf7"}
+.ti-photo:before{content:"\eb0a"}
+.ti-settings:before{content:"\eb20"}
+.ti-video:before{content:"\ed22"}
+.ti-menu-2:before{content:"\ec42"}
+.ti-chart-bar:before{content:"\ea59"}
+.ti-chart-line:before{content:"\ea5c"}
+.ti-chart-pie:before{content:"\ea5d"}
+.ti-chart-dots:before{content:"\ee2f"}
+.ti-sparkles:before{content:"\f6d7"}
+.ti-plus:before{content:"\eb0b"}
+.ti-circle-check:before{content:"\ea67"}
+.ti-clock:before{content:"\ea70"}
+.ti-calendar-event:before{content:"\ea52"}
+.ti-file-text:before{content:"\eaa2"}
+.ti-file-upload:before{content:"\ec91"}
+.ti-external-link:before{content:"\ea99"}
+.ti-bookmark:before{content:"\ea3a"}
+.ti-search:before{content:"\eb1c"}
+.ti-check:before{content:"\ea5e"}
+.ti-arrow-left:before{content:"\ea19"}
+.ti-arrow-right:before{content:"\ea1f"}
+.ti-chevron-down:before{content:"\ea5f"}
+.ti-x:before{content:"\eb55"}
+.ti-pencil:before{content:"\eb04"}
+.ti-send:before{content:"\eb1e"}
+.ti-copy:before{content:"\ea7a"}
+.ti-refresh:before{content:"\eb13"}
+.ti-calendar-time:before{content:"\ee21"}
+.ti-filter:before{content:"\eaa5"}

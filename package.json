@@ -1,0 +1,16 @@
+{
+  "name": "postcannon",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "sh node-runtime --env-file-if-exists=.env server.mjs",
+    "test": "sh node-runtime --test --test-concurrency=1 tests/*.test.mjs",
+    "service": "sh node-runtime service.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

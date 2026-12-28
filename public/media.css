@@ -1,0 +1,27 @@
+.media-checks {
+  display: grid;
+  gap: .55rem;
+  min-width: 0;
+  font-size: .84rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.media-checks p { margin: 0; }
+.media-checks .media-result {
+  display: grid;
+  gap: .2rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--border);
+}
+.media-checks .media-heading {
+  display: flex;
+  gap: .2rem .7rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-variant-numeric: tabular-nums;
+}
+.media-checks .media-error {
+  padding-left: .55rem;
+  border-left: 3px solid var(--accent);
+}
+#preflight:empty { display: none; }

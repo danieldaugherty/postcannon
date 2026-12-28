@@ -1,0 +1,10 @@
+#!/bin/sh
+# npm may be on a different Node installation than Homebrew.
+set -eu
+for candidate in "${POSTCANNON_NODE:-}" "$(command -v node || true)" /opt/homebrew/bin/node /usr/local/bin/node; do
+  if [ -x "$candidate" ] && "$candidate" -e 'require("node:sqlite")' >/dev/null 2>&1; then
+    exec "$candidate" "$@"
+  fi
+done
+echo 'PostCannon requires Node.js 22.13+ with node:sqlite. Install a current LTS or set POSTCANNON_NODE.' >&2
+exit 1
